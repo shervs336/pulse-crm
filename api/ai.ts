@@ -1,6 +1,6 @@
 // Vercel serverless function: POST /api/ai, GET /api/ai (status).
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { aiConfigured, handleAi } from '../server/ai'
+import { aiConfigured, handleAi } from '../server/ai.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method === 'GET') return res.status(200).json({ live: aiConfigured() })

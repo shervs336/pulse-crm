@@ -2,7 +2,7 @@
 // Vercel function (api/ai.ts). The API key never reaches the browser.
 import { ApiError, GoogleGenAI } from '@google/genai'
 import { z } from 'zod'
-import { AskAnswerSchema, CallInsightsSchema, EmailDraftSchema, LeadScoreSchema, type AiRequest, type AiResponse } from '../shared/schemas'
+import { AskAnswerSchema, CallInsightsSchema, EmailDraftSchema, LeadScoreSchema, type AiRequest, type AiResponse } from '../shared/schemas.js'
 
 // Google Gemini has a free tier (get a key at https://aistudio.google.com/apikey).
 // Tries each model in order: free-tier models are sometimes overloaded (503) or out of quota (429),
