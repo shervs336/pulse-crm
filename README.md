@@ -1,5 +1,7 @@
 # Pulse CRM — AI Sales Assistant (demo)
 
+**Live demo: https://pulse-crm-beta-six.vercel.app** (live AI on Gemini's free tier)
+
 A portfolio demo of a B2B sales CRM with built-in AI, powered by Google Gemini's free tier. Lumen Analytics and every company, contact and deal in it are fictional sample data.
 
 **Stack:** React 19 · TypeScript · Vite · Tailwind CSS v4 · Zustand · Recharts · Google Gen AI SDK (Gemini Flash, free tier).
